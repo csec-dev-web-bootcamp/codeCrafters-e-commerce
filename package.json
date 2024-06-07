@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "My webpack project",
   "scripts": {
-    "dev": "pnpm -r --parellal dev",
-    "dev:client": "pnpm --filter client dev",
-    "dev:server": "pnpm --filter server dev",
+    "dev": "node init && pnpm -r --parellal dev",
+    "dev:client": "node init && pnpm --filter client dev",
+    "dev:server": "node init && pnpm --filter server dev",
     "develop:server": "pnpm --filter server develop",
     "watch:server": "pnpm --filter server watch",
     "eslint": "eslint ./",
