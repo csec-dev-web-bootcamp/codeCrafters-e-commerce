@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "My webpack project",
   "scripts": {
-    "dev": "webpack --watch",
+    "dev": "node init && webpack --watch",
     "develop": "nodemon dist/main.js",
-    "build": "webpack --mode=production --node-env=production",
-    "build:dev": "webpack --mode=development",
-    "build:prod": "webpack --mode=production --node-env=production",
+    "build": "node init && webpack --mode=production --node-env=production",
+    "build:dev": "node init && webpack --mode=development",
+    "build:prod": "node init && webpack --mode=production --node-env=production",
     "watch": "webpack --watch"
   },
   "keywords": [],
